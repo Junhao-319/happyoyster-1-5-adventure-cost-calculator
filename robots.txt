@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/happyoyster-1-5-adventure-cost-calculator/sitemap.xml
